@@ -1,0 +1,10 @@
+{
+  "name": "GLOWNY CITY 예시 화면",
+  "short_name": "GLOWNY 예시",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1E2D42",
+  "theme_color": "#1E2D42",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
